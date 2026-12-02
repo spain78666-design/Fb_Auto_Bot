@@ -13,6 +13,15 @@
     { "src": "/admin-panel", "dest": "/landing_page/admin-panel.html" },
     { "src": "/admin-panel/(.*)", "dest": "/landing_page/admin-panel.html" },
     { "src": "/admin", "dest": "/landing_page/admin-panel.html" },
+    {
+      "src": "/assets/(.*\\.mp4)",
+      "headers": {
+        "Content-Type": "video/mp4",
+        "Accept-Ranges": "bytes",
+        "Cache-Control": "public, max-age=86400"
+      },
+      "dest": "/landing_page/assets/$1"
+    },
     { "src": "/assets/(.*)", "dest": "/landing_page/assets/$1" },
     { "src": "/(.*)", "dest": "/landing_page/index.html" }
   ]
