@@ -553,6 +553,7 @@
 
       <!-- Zone 2: Clean Single-Line Navigation Links -->
       <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#video-tour" class="cyber-nav-link hover:text-cyan-300 transition-colors whitespace-nowrap shrink-0">Video Walkthrough</a>
         <a href="#page-guide" class="cyber-nav-link hover:text-cyan-300 transition-colors whitespace-nowrap shrink-0">12-Page Guide</a>
         <a href="#capabilities" class="cyber-nav-link hover:text-cyan-300 transition-colors whitespace-nowrap shrink-0">Core Engines</a>
         <a href="#comparison" class="cyber-nav-link hover:text-cyan-300 transition-colors whitespace-nowrap shrink-0">Comparison</a>
@@ -577,10 +578,10 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-drawer" class="hidden lg:hidden bg-[#070b1d]/95 backdrop-blur-xl border-b border-cyan-500/20 px-4 py-4 space-y-3">
       <div class="grid grid-cols-2 gap-2 text-xs font-semibold text-slate-200">
+        <a href="#video-tour" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 hover:border-emerald-400/60">Video Walkthrough</a>
         <a href="#page-guide" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl bg-slate-900/90 border border-cyan-500/20 hover:border-cyan-400/60">12-Page Guide</a>
         <a href="#capabilities" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl bg-slate-900/90 border border-fuchsia-500/20 hover:border-fuchsia-400/60">Core Engines</a>
-        <a href="#comparison" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl bg-slate-900/90 border border-violet-500/20 hover:border-violet-400/60">Comparison</a>
-        <a href="#pricing" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl bg-slate-900/90 border border-emerald-500/20 hover:border-emerald-400/60">Pricing</a>
+        <a href="#pricing" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl bg-slate-900/90 border border-violet-500/20 hover:border-violet-400/60">Pricing</a>
       </div>
       <div class="flex flex-col gap-2 pt-2 border-t border-slate-800/80">
         <a href="whatsapp://send?phone=14015721696&text=Hi%2C%20I%20want%20to%20buy%20a%20License%20Key%20for%20FB%20Auto%20Bot." onclick="openWhatsApp(event, 'Hi, I want to buy a License Key for FB Auto Bot.')" class="w-full py-2.5 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-fuchsia-600 to-violet-600 text-center">Order License Key via WhatsApp</a>
@@ -614,6 +615,11 @@
 
                 <a href="whatsapp://send?phone=14015721696&text=Hi%2C%20I%20want%20to%20buy%20a%20License%20Key%20for%20FB%20Auto%20Bot." onclick="openWhatsApp(event, 'Hi, I want to buy a License Key for FB Auto Bot.')" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-sm font-semibold text-white bg-slate-900/90 hover:bg-slate-800 border border-fuchsia-500/45 hover:border-fuchsia-400 shadow-[0_0_20px_rgba(244,63,142,0.18)] transition-all cursor-pointer whitespace-nowrap">
                   <span>Order Key via WhatsApp</span>
+                </a>
+
+                <a href="#video-tour" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300 hover:text-emerald-200 px-2.5 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 hover:border-emerald-400 transition-all whitespace-nowrap">
+                  <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  <span>Watch Full Video Tour</span>
                 </a>
 
                 <button type="button" onclick="openDownloadModal()" class="text-xs font-semibold text-cyan-300 hover:text-cyan-200 underline underline-offset-4 px-2 py-2 cursor-pointer whitespace-nowrap">
@@ -869,6 +875,64 @@
             </div>
           </div>
 
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete A-to-Z Video Walkthrough Section -->
+    <section id="video-tour" class="py-16 lg:py-24 border-b border-cyan-500/15 bg-[#060919]/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div class="max-w-3xl">
+            <div class="font-mono text-xs font-semibold uppercase tracking-widest text-emerald-400 mb-2">Complete A-to-Z English Walkthrough · 4 Min Tour</div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              Watch how every tool runs—<span class="cyber-gradient-text">from Setup &amp; HWID to all 12 modules.</span>
+            </h2>
+            <p class="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
+              Full narrated overview showing Windows installation, Machine HWID license activation, single &amp; 100+ bulk account/cookie imports, Chrome Path profiles, &lt;1ms multi-tab Marketplace publishing, 10-account Page creation, Reels, Groups, Friends &amp; Logs.
+            </p>
+          </div>
+          <a href="assets/fb_autobot_overview.mp4" download="FB_Auto_Bot_Complete_Overview.mp4" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-cyan-200 bg-slate-900/90 hover:bg-slate-800 border border-cyan-500/35 transition-colors whitespace-nowrap shrink-0 self-start md:self-auto">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>Download Video (.mp4)</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Left: Native HD Video Player -->
+          <div class="lg:col-span-8 cyber-card hud-frame rounded-2xl p-3 sm:p-4 flex flex-col justify-between">
+            <div class="relative aspect-video rounded-xl overflow-hidden bg-[#040714] border border-cyan-500/30 shadow-[0_0_32px_rgba(34,211,238,0.16)]">
+              <video
+                id="overview-video"
+                class="w-full h-full object-contain bg-[#040714]"
+                controls
+                preload="metadata"
+                playsinline
+                poster="assets/video_poster.jpg"
+              >
+                <source src="assets/fb_autobot_overview.mp4" type="video/mp4">
+                Your browser does not support embedded MP4 playback.
+              </video>
+            </div>
+            <div class="pt-3.5 px-1 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="flex items-center gap-2 text-slate-300">
+                <span class="font-mono text-[11px] font-bold text-cyan-300">NOW COVERING:</span>
+                <span id="video-active-label" class="font-semibold text-white">01 · Complete Suite Overview (00:00)</span>
+              </div>
+              <span class="font-mono text-[11px] text-slate-400">720p HD · English Voiceover · Click any chapter →</span>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Timestamp Chapters -->
+          <div class="lg:col-span-4 cyber-card rounded-2xl p-3.5 flex flex-col">
+            <div class="px-2 py-2 mb-2 flex items-center justify-between border-b border-cyan-500/20">
+              <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-cyan-300">Video Chapters (14)</span>
+              <span class="font-mono text-[11px] text-slate-400">04:20 Total</span>
+            </div>
+            <div id="video-chapters-list" class="space-y-1 overflow-y-auto max-h-[390px] pr-1">
+              <!-- Populated cleanly via JS -->
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1750,8 +1814,80 @@
       }
     }
 
+    const VIDEO_CHAPTERS = [
+      { sec: 0, time: '00:00', title: '01 · Complete Suite Overview' },
+      { sec: 11.6, time: '00:11', title: '02 · Setup (.exe) & HWID Key Activation' },
+      { sec: 30.6, time: '00:30', title: '03 · Operational Dashboard & Zoom/Sidebar' },
+      { sec: 49.1, time: '00:49', title: '04 · Accounts Manager (Bulk & Cookies)' },
+      { sec: 71.8, time: '01:11', title: '05 · Extract ID Cookie (Live vs Checkpoint)' },
+      { sec: 91.5, time: '01:31', title: '06 · Chrome Path Bridge (Local Profiles)' },
+      { sec: 106.7, time: '01:46', title: '07 · Standard & Bulk Listing (<1ms)' },
+      { sec: 132.3, time: '02:12', title: '08 · Product Listing Multi-Tab Folders' },
+      { sec: 150.2, time: '02:30', title: '09 · Renew / Delete Marketplace Listings' },
+      { sec: 168.7, time: '02:48', title: '10 · FB Group Posting + METUS / FewFeed' },
+      { sec: 187.1, time: '03:07', title: '11 · Create FB Pages (10+ Accounts Bulk)' },
+      { sec: 205.9, time: '03:25', title: '12 · Upload FB Reels (MP4 + Spintax)' },
+      { sec: 224.3, time: '03:44', title: '13 · Friend Requests, Page Follow & Photos' },
+      { sec: 241.9, time: '04:01', title: '14 · User Profile, Logs & Licensing Plans' }
+    ];
+
+    function renderVideoChapters(activeIdx = 0) {
+      const list = document.getElementById('video-chapters-list');
+      const activeLabel = document.getElementById('video-active-label');
+      if (!list) return;
+      list.innerHTML = VIDEO_CHAPTERS.map((ch, idx) => {
+        const isAct = idx === activeIdx;
+        return `
+          <button
+            type="button"
+            onclick="jumpVideoChapter(${idx})"
+            class="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl border text-left text-xs transition-colors cursor-pointer ${
+              isAct
+                ? 'bg-gradient-to-r from-cyan-500/20 to-emerald-500/15 border-cyan-400/55 text-white font-semibold'
+                : 'bg-slate-900/50 border-slate-800/80 text-slate-300 hover:border-cyan-500/35 hover:text-white'
+            }"
+          >
+            <span class="truncate">${ch.title}</span>
+            <span class="font-mono text-[11px] ${isAct ? 'text-emerald-300' : 'text-cyan-300/80'} shrink-0">${ch.time}</span>
+          </button>
+        `;
+      }).join('');
+      if (activeLabel && VIDEO_CHAPTERS[activeIdx]) {
+        activeLabel.innerText = `${VIDEO_CHAPTERS[activeIdx].title} (${VIDEO_CHAPTERS[activeIdx].time})`;
+      }
+    }
+
+    function jumpVideoChapter(idx) {
+      const video = document.getElementById('overview-video');
+      const ch = VIDEO_CHAPTERS[idx];
+      if (!video || !ch) return;
+      video.currentTime = ch.sec;
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {});
+      }
+      renderVideoChapters(idx);
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       renderPageGuide('standard_listing');
+      renderVideoChapters(0);
+
+      const video = document.getElementById('overview-video');
+      if (video) {
+        let lastActiveIdx = 0;
+        video.addEventListener('timeupdate', () => {
+          const t = video.currentTime;
+          let idx = 0;
+          for (let i = 0; i < VIDEO_CHAPTERS.length; i++) {
+            if (t >= VIDEO_CHAPTERS[i].sec - 0.25) idx = i;
+          }
+          if (idx !== lastActiveIdx) {
+            lastActiveIdx = idx;
+            renderVideoChapters(idx);
+          }
+        });
+      }
 
       document.querySelectorAll('.faq-toggle').forEach(toggle => {
         toggle.addEventListener('click', () => {
